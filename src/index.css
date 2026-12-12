@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Code", "SF Mono", Menlo, Consolas, monospace;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  color: #f1f5f9;
+  background-color: #060a15;
+  background-image:
+    radial-gradient(ellipse 65% 50% at 15% 15%, rgba(34, 211, 238, 0.09), transparent 70%),
+    radial-gradient(ellipse 60% 55% at 88% 12%, rgba(168, 85, 247, 0.14), transparent 70%),
+    radial-gradient(ellipse 55% 45% at 85% 92%, rgba(99, 102, 241, 0.14), transparent 70%),
+    radial-gradient(ellipse 50% 45% at 10% 90%, rgba(56, 189, 248, 0.08), transparent 70%);
+  background-attachment: fixed;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* current flowing along a trace */
+@keyframes flow {
+  to {
+    stroke-dashoffset: -24;
+  }
+}
+.trace-flow {
+  stroke-dasharray: 6 6;
+  animation: flow 1s linear infinite;
+}

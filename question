@@ -1,0 +1,115 @@
+# MODE: EASY
+
+**1. LED and Resistor Selection**
+
+A green LED with an assumed forward voltage of 2.2 V must be connected to a 9 V battery. The target current is 7 mA, with an acceptable range of 6 mA to 8 mA.
+
+Determine the appropriate resistor value, select a suitable resistor from the available components, and construct the circuit.
+
+**2. Three LEDs in Parallel**
+
+A 9 V battery supplies one resistor, which then feeds three (3) identical red LEDs connected in parallel. The total current flowing through the resistor is 11 mA.
+
+Using the lowest voltage drop indicated in the chart (1.63 V), calculate the required resistor value. Choose a standard resistor value, then determine the actual total current and the current flowing through each LED.
+
+**3. THE NIGHT RESISTOR**
+
+Kurt has a 9 V battery and two LEDs connected in parallel, each requiring a voltage drop of 2.2 V. He wants exactly 8.3 mA flowing through the LEDs.
+
+He has the following resistors available: 680 Ω, 820 Ω, 1 kΩ, and 47 kΩ.
+
+**SOLVE:**
+
+a. What voltage must the resistor drop?
+
+b. What resistance is required to obtain exactly 10 mA?
+
+c. Which single resistor from his available components will produce a current closest to 10 mA, and what will the actual current be?
+
+---
+
+# MODE: MODERATE
+
+**1. Three LEDs in Parallel**
+
+A small electronic project requires three LEDs (red, yellow, and green) to light up simultaneously using a 9 V battery.
+
+Each LED must operate at exactly 7 mA. Determine the appropriate resistor value for each LED branch and construct the parallel circuit.
+
+**2. Transistor-Controlled LED Circuit**
+
+A 9 V battery supplies a diode with a voltage drop of 0.7 V. The diode's output (RAIL A) powers two parallel branches: one containing a blue LED with resistor R₁, and the other containing a green LED with resistor R₂.
+
+Each LED must have a current of 10 mA flowing through it. Both LED branches return through the collector of a transistor, whose emitter is connected to the negative terminal of the battery.
+
+When the transistor is ON, the voltage drop between its collector and emitter is 0.2 V. A base resistor (R₃) connects RAIL A to the transistor's base. The base-emitter voltage drop is 0.7 V, and the base current is one-tenth (1/10) of the collector current.
+
+Using the lowest voltage drop, calculate the required values of R₁, R₂, and R₃.
+
+**3. Dewps' Two-LED Transistor Circuit**
+
+Dewps has a 9 V battery, one 2N2222 transistor, and two LEDs. Each LED requires a voltage drop of 2.0 V, and he wants exactly 8.3 mA flowing through each LED.
+
+The two LEDs are connected in parallel, with each LED having its own series resistor. Both branches share one transistor, which controls the switching of both LEDs.
+
+Construct the circuit using the appropriate components and connections.
+
+---
+
+# MODE: COMPLEX
+
+**1. Circuit Reconstruction and Resistor Calculation**
+
+Reconstruct the circuit shown in the provided diagram. To complete the circuit, calculate the missing resistor value.
+
+The LED must operate within a current range of 6 mA to 8 mA.
+
+**Note:** Use a three-turn inductor.
+
+**2. Alternating LED Blinker Circuit**
+
+An LED blinker circuit powered by a 9 V supply uses two transistors that alternately switch a red LED and a yellow LED ON and OFF.
+
+Each LED must carry a current of 10 mA when ON. Each conducting transistor has a voltage drop of 0.2 V.
+
+Each transistor's base receives a current of 0.2 mA through its own base resistor (R₃ and R₄), with a base-emitter voltage drop of 0.7 V.
+
+Using the lowest voltage drop, calculate the required values of:
+
+- R₁ – Red LED resistor
+- R₂ – Yellow LED resistor
+- R₃ – First transistor's base resistor
+- R₄ – Second transistor's base resistor
+
+**3. Automatic Traffic Light Circuit**
+
+A school robotics club is building a toy traffic light for a model town. The traffic light must automatically cycle through green → yellow → red, with a short warning period for the yellow light.
+
+The available components are:
+
+- One 9 V battery
+- Three (3) 2N2222 transistors
+- Three (3) LEDs (green, yellow, and red)
+- Three (3) 680 Ω resistors
+- Three (3) 47 kΩ resistors
+- Three (3) 100 µF capacitors
+
+**SOLVE:**
+
+a. How much current flows through an LED while it is ON?
+
+b. How long does each light stay ON (green, yellow, and red)?
+
+c. How long does one complete cycle take?
+
+**4. Transistor-Controlled Two-LED Circuit**
+
+A student is tasked with constructing a transistor-controlled LED circuit using a 9 V battery and two LEDs (red and green) connected in parallel.
+
+Each LED must operate at approximately 7 mA. The assumed forward voltage drops are 2.0 V for the red LED and 2.2 V for the green LED.
+
+The following resistor values are available: 680 Ω, 820 Ω, 1 kΩ, 4.7 kΩ, and 47 kΩ.
+
+Calculate the appropriate series resistor for each LED branch. Select the most suitable resistor values from the available components, then construct the circuit with the correct component connections and polarities.
+
+**Note:** Use a three-turn inductor.
